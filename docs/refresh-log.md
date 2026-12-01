@@ -16,3 +16,4 @@ and pushes to `main`, so it is not something to trigger casually. `workflow_disp
 whoever wants to prove it works before waiting a month.
 2026-10-01 — refresh ran; job result: failure; new data: unknown
 2026-11-01 — refresh ran; job result: failure; new data: unknown
+2026-12-01 — refresh ran; job result: failure; new data: unknown
